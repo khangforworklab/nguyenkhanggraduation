@@ -8,7 +8,7 @@
 <meta property="og:title" content="Thư mời tốt nghiệp · Trần Lê Nguyên Khang">
 <meta property="og:description" content="Graduation Ceremony · Class of 2027 · Trường Đại học Giao thông vận tải TP.HCM">
 <meta property="og:image" content="thumbnail.jpg">
-<link rel="artifact-thumbnail" href="thumbnail.jpg">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700;800;900&family=Playfair+Display:ital,wght@1,600;1,700&family=Cinzel:wght@900&display=swap" rel="stylesheet">
 <style>
@@ -555,7 +555,7 @@ footer p{font-size:16px}
     try {
       await post(d);
       const going = d.answer === 'Sẽ tham dự';
-      rsvp.innerHTML = '<div class="thx"><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="36" fill="none" stroke="currentColor" stroke-width="4"/><path d="M24 41 l11 11 l21 -24" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><h2>Đã ghi nhận &amp; cảm ơn</h2><p class="who"></p><blockquote hidden></blockquote><p class="mail">Thư cảm ơn đang trên đường đến Gmail của bạn.</p></div>';
+      rsvp.innerHTML = '<div class="thx"><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="36" fill="none" stroke="currentColor" stroke-width="4"/><path d="M24 41 l11 11 l21 -24" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><h2>Đã ghi nhận &amp; cảm ơn</h2><p class="who"></p><blockquote hidden></blockquote><p class="mail">Thư cảm ơn đang trên đường đến Gmail của bạn. Không thấy thì bạn xem thử mục <b>Thư rác</b> hoặc <b>Quảng cáo</b>, rồi bấm <b>“Không phải thư rác”</b> giúp Khang nha!</p></div>';
       rsvp.querySelector('.who').textContent = going
         ? 'Cảm ơn ' + d.name + ' đã xác nhận tham dự! Hẹn gặp bạn lúc 15:00, Chủ Nhật ngày 27.06.2027 nhé.'
         : 'Cảm ơn ' + d.name + ' đã báo cho Khang. Tiếc là hôm đó không gặp được bạn <3';
