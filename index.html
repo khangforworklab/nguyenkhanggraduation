@@ -745,7 +745,7 @@ footer p{font-size:16px}
 
   // ===== 4. Hiện dần khi cuộn =====
   if (!reduce && 'IntersectionObserver' in window) {
-    const els = document.querySelectorAll('#gioi-thieu > *:not(style), #thu-moi > *:not(style), .letter, #xac-nhan .reg, footer > *');
+    const els = document.querySelectorAll('#gioi-thieu > *:not(style), #thu-moi > *:not(style), .letter, #xac-nhan .reg, footer > *:not(.back)');
     const io = new IntersectionObserver(es => es.forEach(en => {
       if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
     }), { threshold: .12, rootMargin: '0px 0px -6% 0px' });
