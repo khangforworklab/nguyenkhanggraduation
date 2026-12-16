@@ -378,7 +378,7 @@ footer p{font-size:16px}
     <span class="lb">Liên hệ qua Zalo</span>
     <div class="ppl">
       <div class="who2"><small>Nguyên Khang</small><div class="num">0978169747</div><a class="btn p" href="https://zalo.me/0978169747">NHẮN ZALO</a></div>
-      <div class="who2"><small>Thục Linh</small><div class="num">0987654321</div><a class="btn p" href="https://zalo.me/0987654321">NHẮN ZALO</a></div>
+      <div class="who2"><small>Thục Linh</small><div class="num">0856987246</div><a class="btn p" href="https://zalo.me/0856987246">NHẮN ZALO</a></div>
     </div>
   </div>
 
@@ -399,7 +399,7 @@ footer p{font-size:16px}
   const setGuest = () => {
     const k = decodeURIComponent(location.hash.slice(1)).toLowerCase();
     if (!k || SECTIONS.includes(k)) return;
-    g.textContent = GUESTS[k] || k.split('-').map(s => s.charAt(0).toUpperCase() + s.slice(1)).join(' ');
+    g.textContent = GUESTS[k] || k.split(/[-_+\s]+/).filter(Boolean).map(s => s.charAt(0).toUpperCase() + s.slice(1)).join(' ');
   };
   // Tên khách ở "Bạn thân mến" tự điền vào ô "Tên của bạn" của hai phiếu
   const DEFAULT_GUEST = 'Bạn thân mến';
