@@ -10,7 +10,7 @@
 <meta property="og:image" content="https://khangforworklab.github.io/nguyenkhanggraduation/thumbnail.jpg">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700;800;900&family=Playfair+Display:ital,wght@1,600;1,700&family=Cinzel:wght@900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700;800;900&family=Playfair+Display:ital,wght@1,600;1,700&family=Cinzel:wght@900&family=Patrick+Hand&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#0a2e2b;--bg2:#0f3d39;--deep:#071f1d;--c1:#145550;--c2:#0e403c;--head:#0a302d;--line:#22605a;--dash:#2f7a72;--gold:#e9c27a;--acc:#d8423f;--tint:rgba(216,66,63,.1);--ring:rgba(233,194,122,.5);--btn:#e9c27a;--btnink:#0a2e2b;--soft:#bfd8d4;--pr:8,38,36;--acc2:#d8423f;--paperA:#dcf1ea;--paperB:#a9d8cb;--wine:#a3202f;--wt:#ffffff;--shade:linear-gradient(180deg,rgba(7,31,29,.9) 0%,rgba(7,31,29,.45) 30%,rgba(7,31,29,.5) 62%,rgba(7,31,29,.94) 100%);
 --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
@@ -382,6 +382,134 @@ body.opened .cv{opacity:0;transform:translateY(-24px)}
   </form>
 </section>
 
+<!-- ============ 7. LOCATION ============ -->
+<style>
+.loc{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,56px);align-items:start}
+.map{position:relative;background:#fffdf8;border:1.5px solid #0a2e2b;padding:14px;margin-top:20px;box-shadow:0 14px 30px rgba(20,37,74,.12);transform:rotate(-1deg)}
+.map svg{display:block;width:100%;height:auto}
+.loc>*{min-width:0}
+.map .map-m{display:none}
+@media(max-width:640px){.map .map-d{display:none}.map .map-m{display:block}.map{padding:10px;transform:rotate(-.6deg)}}
+.map .t{font-family:'Patrick Hand',cursive}
+.memo{position:relative;background:#fffdf8;padding:26px 24px 24px 46px;box-shadow:0 14px 30px rgba(20,37,74,.14);transform:rotate(1.2deg);background-image:repeating-linear-gradient(180deg,transparent 0 31px,rgba(20,37,74,.12) 31px 32px);font-family:'Patrick Hand',cursive;font-size:21px;line-height:32px}
+.memo::before{content:"";position:absolute;left:0;top:10px;bottom:10px;width:22px;background:radial-gradient(circle at 11px 50%,#f4ecd8 6px,transparent 7px) 0 0/22px 32px repeat-y}
+.memo h3{font:400 30px/1.1 'Patrick Hand',cursive;margin:0 0 4px;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:6px}
+.memo ul{margin:0;padding-left:18px}
+.memo .ct{margin-top:8px;color:var(--acc)}
+.gmap{display:inline-flex;align-items:center;gap:8px;margin-top:18px;background:#0a2e2b;color:#fffdf8;text-decoration:none;border-radius:99px;padding:12px 22px;font:600 14px Oswald;letter-spacing:.18em}
+.pin{transform-origin:50% 100%;animation:pin 1.8s ease-in-out infinite}
+@keyframes pin{50%{transform:translateY(-5px)}}
+.dash{stroke-dasharray:6 7;animation:walk 1.2s linear infinite}
+@keyframes walk{to{stroke-dashoffset:-26}}
+@media(max-width:860px){.loc{grid-template-columns:1fr}}
+</style>
+<section id="location" class="band">
+  <div class="wrap">
+    <h2 class="lh">Location</h2>
+    <div class="loc">
+      <div class="map"><div class="mapsc">
+        <svg class="map-d" viewBox="-66 0 626 420" role="img" aria-label="Sơ đồ vẽ tay, trường nằm ở góc đường Võ Oanh và đường Nguyễn Gia Trí: điểm hẹn ở phía trước tòa nhà hành chính có mái vòm vàng; đi qua tòa nhà là tới sân trường, nơi tổ chức lễ">
+          <defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#14254a" stroke-width="1" opacity=".25"/></pattern></defs>
+          <!-- đường Võ Oanh -->
+          <!-- đường Nguyễn Gia Trí (bên trái) -->
+          <path d="M-58 8 C-56 120 -60 260 -57 404 L-18 404 C-21 260 -17 120 -19 8 Z" fill="#e7dfcf" stroke="#14254a" stroke-width="1.6"/>
+          <text class="t" font-size="18" fill="#14254a" transform="translate(-32 320) rotate(-90)">Đường Nguyễn Gia Trí →</text>
+          <path d="M-18 360 C150 352 400 366 550 356 L550 398 C400 408 150 394 -18 404 Z" fill="#e7dfcf" stroke="#14254a" stroke-width="1.6"/>
+          <text class="t" x="34" y="388" font-size="20" fill="#14254a">Đường Võ Oanh →</text>
+          <!-- khuôn viên -->
+          <path d="M40 40 L520 30 L528 336 L36 344 Z" fill="none" stroke="#14254a" stroke-width="1.6" stroke-dasharray="2 5"/>
+          <!-- cổng chính -->
+          <rect x="246" y="326" width="70" height="22" fill="#14254a"/>
+          <text class="t" x="324" y="346" font-size="19" fill="#14254a">Cổng chính</text>
+          <!-- tòa mái vòm vàng: đi qua trước -->
+          <rect x="196" y="214" width="168" height="62" fill="url(#hatch)" stroke="#14254a" stroke-width="1.6"/>
+          <path d="M252 214 Q280 174 308 214 Z" fill="#e2b85a" stroke="#14254a" stroke-width="1.6"/>
+          <line x1="280" y1="186" x2="280" y2="174" stroke="#14254a" stroke-width="1.6"/>
+          <rect x="212" y="226" width="136" height="40" rx="4" fill="#fffdf8" opacity=".92"/>
+          <text class="t" x="280" y="244" font-size="17" fill="#14254a" text-anchor="middle">Tòa nhà hành chính</text>
+          <text class="t" x="280" y="261" font-size="13" fill="#6c7896" text-anchor="middle">(mái vòm vàng)</text>
+          <!-- sân trường: phía sau tòa nhà -->
+          <rect x="190" y="52" width="180" height="96" rx="6" fill="rgba(157,183,217,.45)" stroke="#14254a" stroke-width="1.6"/>
+          <text class="t" x="206" y="138" font-size="21" fill="#14254a">Sân trường</text>
+          <!-- các khối nhà phụ (đã đổi bên) -->
+          <rect x="60" y="52" width="80" height="250" fill="url(#hatch)" stroke="#14254a" stroke-width="1.2"/>
+          <rect x="420" y="150" width="80" height="150" fill="url(#hatch)" stroke="#14254a" stroke-width="1.2"/>
+          <rect x="85" y="112" width="30" height="130" rx="4" fill="#fffdf8" opacity=".92"/>
+          <text class="t" font-size="17" fill="#14254a" text-anchor="middle" transform="translate(106 177) rotate(-90)">Giảng đường B</text>
+          <rect x="445" y="160" width="30" height="130" rx="4" fill="#fffdf8" opacity=".92"/>
+          <text class="t" font-size="17" fill="#14254a" text-anchor="middle" transform="translate(466 225) rotate(-90)">Giảng đường C</text>
+          <!-- lối đi: cổng chính → qua tòa mái vòm → sân trường -->
+          <path class="dash" d="M281 326 L281 280 M281 210 C281 190 300 180 300 164 L300 132" fill="none" stroke="#b23a3a" stroke-width="3" stroke-linecap="round"/>
+          <path d="M292 140 L300 128 L308 140" fill="none" stroke="#b23a3a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- ghim -->
+          <g transform="translate(281 323) scale(.72) translate(-280 -236)"><g class="pin"><path d="M280 236 c-14 0 -22 -10 -22 -20 c0 -14 22 -34 22 -34 s22 20 22 34 c0 10 -8 20 -22 20z" fill="#b23a3a" stroke="#14254a" stroke-width="1.4"/><circle cx="280" cy="214" r="6" fill="#fffdf8"/></g></g>
+          <text class="t" x="206" y="86" font-size="18" fill="#14254a">✦ Nơi tổ chức lễ</text>
+          <text class="t" x="306" y="312" font-size="18" fill="#b23a3a">← Hẹn gặp ở đây nhé!</text>
+          <!-- la bàn -->
+          <g transform="translate(466 92)"><circle r="20" fill="none" stroke="#14254a" stroke-width="1.2"/><path d="M0 -16 L5 0 L0 16 L-5 0 Z" fill="#14254a"/><text x="-5" y="-24" font-size="13" font-family="Oswald" fill="#14254a">N</text></g>
+        </svg>
+        <svg class="map-m" viewBox="0 0 360 530" role="img" aria-label="Sơ đồ vẽ tay: vào cổng chính đường Võ Oanh, điểm hẹn ở phía trước tòa nhà hành chính mái vòm vàng; đi qua tòa nhà là tới sân trường, nơi tổ chức lễ">
+          <defs><pattern id="hatchm" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#14254a" stroke-width="1" opacity=".25"/></pattern></defs>
+          <!-- đường Nguyễn Gia Trí (bên trái) -->
+          <path d="M8 6 C10 150 6 330 9 512 L42 512 C40 330 44 150 42 6 Z" fill="#e7dfcf" stroke="#14254a" stroke-width="1.5"/>
+          <text class="t" font-size="16" fill="#14254a" transform="translate(31 330) rotate(-90)">Đường Nguyễn Gia Trí →</text>
+          <!-- đường Võ Oanh (dưới) -->
+          <path d="M42 474 C140 468 260 478 356 470 L356 506 C260 514 140 504 42 512 Z" fill="#e7dfcf" stroke="#14254a" stroke-width="1.5"/>
+          <text class="t" x="70" y="498" font-size="17" fill="#14254a">Đường Võ Oanh →</text>
+          <!-- khuôn viên -->
+          <path d="M58 22 L348 16 L352 456 L56 460 Z" fill="none" stroke="#14254a" stroke-width="1.5" stroke-dasharray="2 5"/>
+          <!-- sân trường -->
+          <rect x="134" y="34" width="176" height="104" rx="6" fill="rgba(157,183,217,.45)" stroke="#14254a" stroke-width="1.5"/>
+          <text class="t" x="146" y="64" font-size="16" fill="#14254a">✦ Nơi tổ chức lễ</text>
+          <text class="t" x="146" y="124" font-size="20" fill="#14254a">Sân trường</text>
+          <!-- giảng đường B (trái), C (phải) -->
+          <rect x="70" y="34" width="50" height="330" fill="url(#hatchm)" stroke="#14254a" stroke-width="1.2"/>
+          <rect x="82" y="130" width="26" height="130" rx="4" fill="#fffdf8" opacity=".92"/>
+          <text class="t" font-size="15" fill="#14254a" text-anchor="middle" transform="translate(100 195) rotate(-90)">Giảng đường B</text>
+          <rect x="298" y="176" width="44" height="160" fill="url(#hatchm)" stroke="#14254a" stroke-width="1.2"/>
+          <rect x="307" y="196" width="26" height="120" rx="4" fill="#fffdf8" opacity=".92"/>
+          <text class="t" font-size="15" fill="#14254a" text-anchor="middle" transform="translate(325 256) rotate(-90)">Giảng đường C</text>
+          <!-- tòa nhà hành chính mái vòm vàng -->
+          <rect x="138" y="238" width="148" height="62" fill="url(#hatchm)" stroke="#14254a" stroke-width="1.5"/>
+          <path d="M186 238 Q212 200 238 238 Z" fill="#e2b85a" stroke="#14254a" stroke-width="1.5"/>
+          <line x1="212" y1="210" x2="212" y2="198" stroke="#14254a" stroke-width="1.5"/>
+          <rect x="148" y="249" width="128" height="40" rx="4" fill="#fffdf8" opacity=".92"/>
+          <text class="t" x="212" y="267" font-size="15" fill="#14254a" text-anchor="middle">Tòa nhà hành chính</text>
+          <text class="t" x="212" y="283" font-size="12" fill="#6c7896" text-anchor="middle">(mái vòm vàng)</text>
+          <!-- lối đi -->
+          <path class="dash" d="M212 440 L212 304 M212 196 C212 176 230 168 230 156 L230 146" fill="none" stroke="#b23a3a" stroke-width="3" stroke-linecap="round"/>
+          <path d="M222 154 L230 142 L238 154" fill="none" stroke="#b23a3a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- cổng chính -->
+          <rect x="180" y="446" width="64" height="20" fill="#14254a"/>
+          <text class="t" x="252" y="462" font-size="16" fill="#14254a">Cổng chính</text>
+          <!-- ghim + điểm hẹn -->
+          <g transform="translate(212 370) scale(.8) translate(-280 -236)"><g class="pin"><path d="M280 236 c-14 0 -22 -10 -22 -20 c0 -14 22 -34 22 -34 s22 20 22 34 c0 10 -8 20 -22 20z" fill="#b23a3a" stroke="#14254a" stroke-width="1.4"/><circle cx="280" cy="214" r="6" fill="#fffdf8"/></g></g>
+          <text class="t" x="232" y="360" font-size="16" fill="#b23a3a">← Hẹn gặp</text>
+          <text class="t" x="246" y="380" font-size="16" fill="#b23a3a">ở đây nhé!</text>
+          <!-- la bàn -->
+          <g transform="translate(326 152)"><circle r="13" fill="none" stroke="#14254a" stroke-width="1.1"/><path d="M0 -10 L3.5 0 L0 10 L-3.5 0 Z" fill="#14254a"/><text x="-4" y="-16" font-size="11" font-family="Oswald" fill="#14254a">N</text></g>
+        </svg>
+      </div></div>
+      <div class="memo">
+        <h3>Hướng dẫn đi chuyển</h3>
+        <ul>
+          <li><b>Ưu tiên đi Grab</b>: đặt điểm đến “Trường ĐH Giao thông vận tải TP.HCM, Số 2 Võ Oanh”.</li>
+          <li>Xuống xe ở <b>cổng chính đường Võ Oanh</b>, đi thẳng tới <b>tòa nhà hành chính</b> (mái vòm vàng). Mình hẹn gặp ở <b>phía trước tòa nhà</b> nha.</li>
+        </ul>
+        <p class="ct">Lạc đường thì gọi Khang: 0978169747 nha!</p>
+        <a class="gmap" href="https://www.google.com/maps/dir/?api=1&amp;destination=Tr%C6%B0%E1%BB%9Dng%20%C4%90%E1%BA%A1i%20h%E1%BB%8Dc%20Giao%20th%C3%B4ng%20v%E1%BA%ADn%20t%E1%BA%A3i%20TP.HCM%2C%202%20V%C3%B5%20Oanh" target="_blank" rel="noopener">MỞ GOOGLE MAPS ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+<style>
+#location{background:var(--bg2);padding-block:clamp(70px,12vh,120px)}
+#location .map,#location .memo{color:#0a2e2b}
+#location .memo h3{color:#0a2e2b}
+#location .memo .ct{color:#d8423f}
+#location .lh{font-size:clamp(32px,5.4vw,56px);font-weight:900;text-align:center;margin-bottom:8px}
+</style>
+
 <style>
 #loi-cam-on{background:var(--bg2);padding-block:clamp(70px,12vh,120px);text-align:center}
 #loi-cam-on h2{font-size:clamp(32px,5.4vw,56px);font-weight:900}
@@ -432,7 +560,7 @@ footer p{font-size:16px}
     "anh-tuan": "Anh Tuấn",
     "hoi-ban": "Hội bạn thân"
   };
-  const SECTIONS = ['bia','gioi-thieu','thu-moi','la-thu','xac-nhan'];
+  const SECTIONS = ['bia','gioi-thieu','thu-moi','la-thu','xac-nhan','location'];
   const g = document.getElementById('guest');
   const setGuest = () => {
     const k = decodeURIComponent(location.hash.slice(1)).toLowerCase();
